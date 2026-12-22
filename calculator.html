@@ -62,8 +62,8 @@
       <div class="container grid-2-col">
         
         <!-- Left Column: Inputs -->
-        <div class="cad-card" style="background: var(--color-slate-900);">
-          <h2 style="font-size: 1.25rem; margin-bottom: 24px; color: var(--color-teak-amber); font-family: var(--font-mono);">// 1. Configure Arena Parameters</h2>
+        <div class="cad-card-light" style="background: var(--color-surface-white);">
+          <h2 style="font-size: 1.25rem; margin-bottom: 24px; color: var(--color-text-architectural); font-family: var(--font-mono);">// 1. Configure Arena Parameters</h2>
           
           <div style="display: flex; flex-direction: column; gap: 20px;">
             <!-- Sport Preset -->
@@ -132,41 +132,41 @@
         </div>
 
         <!-- Right Column: Real-Time Output Dashboard -->
-        <div class="cad-card" style="background: var(--color-slate-900); border-color: var(--color-teak-amber);">
-          <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 12px;">// Estimated Bill of Quantities (BOQ)</div>
-          <h2 style="font-size: 1.5rem; margin-bottom: 24px;">Real-Time Timber Estimate</h2>
+        <div class="cad-card-light" style="background: var(--color-surface-white); border-color: var(--border-cad);">
+          <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-text-architectural); text-transform: uppercase; margin-bottom: 12px;">// Estimated Bill of Quantities (BOQ)</div>
+          <h2 style="font-size: 1.5rem; margin-bottom: 24px; color: var(--color-text-architectural);">Real-Time Timber Estimate</h2>
 
           <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 32px;">
-            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
-              <span style="color: var(--color-slate-300);">Net Playing Area:</span>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--border-cad);">
+              <span style="color: var(--color-text-architectural-muted);">Net Playing Area:</span>
               <span id="out-net-sqft" class="mono" style="font-weight: 600;">2,400 SQFT (223.0 m²)</span>
             </div>
-            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
-              <span style="color: var(--color-slate-300);">Gross Ordered Area (w/ Wastage):</span>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--border-cad);">
+              <span style="color: var(--color-text-architectural-muted);">Gross Ordered Area (w/ Wastage):</span>
               <span id="out-gross-sqft" class="mono text-amber" style="font-weight: 700; font-size: 1.1rem;">2,640 SQFT (245.3 m²)</span>
             </div>
-            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
-              <span style="color: var(--color-slate-300);">Surface Timber Volume (CFT):</span>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--border-cad);">
+              <span style="color: var(--color-text-architectural-muted);">Surface Timber Volume (CFT):</span>
               <span id="out-cft" class="mono" style="font-weight: 600; color: var(--color-maple-primary);">187.0 CFT</span>
             </div>
-            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
-              <span style="color: var(--color-slate-300);">Surface Timber Running Feet (RFT):</span>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--border-cad);">
+              <span style="color: var(--color-text-architectural-muted);">Surface Timber Running Feet (RFT):</span>
               <span id="out-rft" class="mono" style="font-weight: 600;">14,080 RFT</span>
             </div>
-            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
-              <span style="color: var(--color-slate-300);">Sub-Floor Pine Runners (RFT):</span>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--border-cad);">
+              <span style="color: var(--color-text-architectural-muted);">Sub-Floor Pine Runners (RFT):</span>
               <span id="out-runners" class="mono" style="font-weight: 600;">4,224 RFT</span>
             </div>
-            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
-              <span style="color: var(--color-slate-300);">EPDM Shock Elastomer Pads:</span>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--border-cad);">
+              <span style="color: var(--color-text-architectural-muted);">EPDM Shock Elastomer Pads:</span>
               <span id="out-pads" class="mono" style="font-weight: 600;">4,224 Units</span>
             </div>
-            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
-              <span style="color: var(--color-slate-300);">Gross Area (Square Meters):</span>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--border-cad);">
+              <span style="color: var(--color-text-architectural-muted);">Gross Area (Square Meters):</span>
               <span id="out-sq-meters" class="mono" style="font-weight: 600; color: var(--color-maple-primary);">245.3 m²</span>
             </div>
-            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
-              <span style="color: var(--color-slate-300);">Ventilation Skirting Perimeter:</span>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--border-cad);">
+              <span style="color: var(--color-text-architectural-muted);">Ventilation Skirting Perimeter:</span>
               <span id="out-skirting" class="mono" style="font-weight: 600;">61 RMT (200 RFT)</span>
             </div>
           </div>

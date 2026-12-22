@@ -58,35 +58,61 @@
     </section>
 
     <!-- Sub-Floor Cross Section Breakdown -->
-    <section style="padding: 80px 0;">
+    <section class="section-light" style="padding: 80px 0;">
       <div class="container">
         <div style="text-align: center; max-width: 750px; margin: 0 auto 48px;">
           <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 8px;">// Structural Cross-Section</div>
-          <h2 style="font-size: 2.25rem; margin-bottom: 16px;">The 6-Layer Engineered Assembly</h2>
-          <p style="color: var(--color-slate-300);">Designed to absorb impact shock, prevent joint injuries, and guarantee uniform ball bounce across the entire arena surface.</p>
+          <h2 style="font-size: 2.25rem; margin-bottom: 16px; color: var(--color-text-architectural);">The 6-Layer Engineered Assembly</h2>
+          <p style="color: var(--color-text-architectural-muted);">Designed to absorb impact shock, prevent joint injuries, and guarantee uniform ball bounce across the entire arena surface.</p>
         </div>
 
-        <div class="cad-card" style="background: var(--color-slate-900); padding: 40px; margin-bottom: 50px;">
-          <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-teak-amber); margin-bottom: 20px; text-align: center;">[CAD DIAGRAM SCHEMATIC — AIR-CUSHIONED RESILIENT SYSTEM]</div>
+        <div style="max-width: 750px; margin: 0 auto;">
+          <!-- SVG Sub-Floor Cross-Section -->
+          <svg viewBox="0 0 750 320" style="width: 100%; height: auto; margin: 0 auto 32px; display: block;">
+            <!-- Concrete Slab (Layer 1) - bottom -->
+            <rect x="50" y="200" width="650" height="80" fill="#161b22" rx="0"/>
+            <text x="375" y="255" text-anchor="middle" font-family="var(--font-mono)" font-size="0.8rem" fill="#faf8f5">Layer 1: Sub-Base — Reinforced Concrete Slab (M20/M25 Grade, Screeded Flat ±2mm tolerance)</text>
+            
+            <!-- Vapor Barrier (Layer 2) -->
+            <rect x="50" y="160" width="650" height="24" fill="#57606a" rx="0"/>
+            <text x="375" y="177" text-anchor="middle" font-family="var(--font-mono)" font-size="0.7rem" fill="#faf8f5">Layer 2: Vapor Barrier — 250-Micron Heavy-Duty Polyethylene Sheet preventing sub-slab moisture ingress</text>
+            
+            <!-- EPDM Shock Pads (Layer 3) -->
+            <polygon points="325,120 50,80 650,80" fill="#e36209"/>
+            <text x="375" y="95" text-anchor="middle" font-family="var(--font-mono)" font-size="0.7rem" fill="#faf8f5">Layer 3: Elastomer Shock Pads — 19mm Conical EPDM Air-Cell Cushions absorbing vertical impact</text>
+            
+            <!-- Pine Sleepers (Layer 4 & 5) - double-crossed -->
+            <rect x="50" y="80" width="650" height="24" fill="#8b949e" rx="0"/>
+            <text x="375" y="97" text-anchor="middle" font-family="var(--font-mono)" font-size="0.7rem" fill="#161b22">Layer 4 & 5: Dual Resilient Sleepers — Double-crossed kiln-dried Pine runners (45mm × 70mm @ 400mm c/c) for planar stiffness</text>
+            
+            <!-- Hardwood Surface Board (Layer 6) -->
+            <rect x="50" y="40" width="650" height="24" fill="#b37d36" rx="0"/>
+            <text x="375" y="57" text-anchor="middle" font-family="var(--font-mono)" font-size="0.7rem" fill="#161b22">Layer 6: Surface Board — 21mm Tongue &amp; Groove Hardwood Boards (Indian Teak / Canadian Maple)</text>
+            
+            <!-- Anti-Skid PU Lacquer (Layer 7 - top) -->
+            <rect x="50" y="4" width="650" height="24" fill="#238636" rx="0"/>
+            <text x="375" y="21" text-anchor="middle" font-family="var(--font-mono)" font-size="0.7rem" fill="#ffffff">Layer 7: Anti-Skid PU Lacquer — 2-Coat Sports Polyurethane (DIN 18032-2 friction compliant)</text>
+          </svg>
           
-          <div style="display: flex; flex-direction: column; gap: 16px; max-width: 800px; margin: 0 auto; font-family: var(--font-mono); font-size: 0.9rem;">
-            <div style="padding: 14px; background: rgba(201, 151, 76, 0.1); border-left: 4px solid var(--color-teak-amber);">
-              <strong style="color: var(--color-teak-amber);">Layer 6: Surface Coating</strong> — 2-Coat Anti-Skid Sports Polyurethane Lacquer (DIN 18032-2 friction compliant).
+          <!-- Layer key below SVG -->
+          <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; font-size: 0.8rem;">
+            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #faf8f5; color: #161b22;">
+              <rect x="0" y="0" width="12" height="12" fill="#161b22"/><span>Concrete Slab +2mm tolerance</span>
             </div>
-            <div style="padding: 14px; background: rgba(255, 255, 255, 0.03); border-left: 4px solid var(--color-slate-100);">
-              <strong style="color: var(--color-slate-100);">Layer 5: Surface Wear Layer</strong> — 21mm Tongue &amp; Groove Hardwood Boards (Indian Teak / Canadian Maple).
+            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #faf8f5; color: #161b22;">
+              <rect x="0" y="0" width="12" height="12" fill="#57606a"/><span>Vapor Barrier 250µ PE</span>
             </div>
-            <div style="padding: 14px; background: rgba(255, 255, 255, 0.03); border-left: 4px solid var(--color-slate-300);">
-              <strong style="color: var(--color-slate-300);">Layer 3 &amp; 4: Dual Resilient Sleepers</strong> — Double-crossed kiln-dried Pine runners (45mm × 70mm @ 400mm c/c) for planar stiffness.
+            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #faf8f5; color: #161b22;">
+              <polygon points="0,0 12,6 12,12" fill="#e36209"/><span>EPDM Shock Pads 19mm conical</span>
             </div>
-            <div style="padding: 14px; background: rgba(227, 98, 9, 0.1); border-left: 4px solid var(--color-court-amber);">
-              <strong style="color: var(--color-court-amber);">Layer 2: Elastomer Shock Pads</strong> — 19mm Conical EPDM Air-Cell Cushions absorbing vertical impact.
+            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #faf8f5; color: #161b22;">
+              <rect x="0" y="0" width="12" height="12" fill="#8b949e"/><span>Pine Sleepers 45×70mm double-crossed</span>
             </div>
-            <div style="padding: 14px; background: rgba(255, 255, 255, 0.03); border-left: 4px solid var(--color-slate-700);">
-              <strong style="color: var(--color-slate-700);">Layer 1: Vapor Barrier</strong> — 250-Micron Heavy-Duty Polyethylene Sheet preventing sub-slab moisture ingress.
+            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #faf8f5; color: #161b22;">
+              <rect x="0" y="0" width="12" height="12" fill="#b37d36"/><span>T&G Board 21mm Teak/Maple</span>
             </div>
-            <div style="padding: 14px; background: rgba(13, 17, 23, 0.8); border: 1px dashed var(--color-slate-700);">
-              <strong style="color: var(--color-slate-300);">Sub-Base:</strong> Reinforced Concrete Slab (M20/M25 Grade, Screeded Flat ±2mm tolerance).
+            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #faf8f5; color: #161b22;">
+              <rect x="0" y="0" width="12" height="12" fill="#238636"/><span>PU Anti-Skid Lacquer DIN 18032-2</span>
             </div>
           </div>
         </div>
@@ -98,24 +124,24 @@
       <div class="container">
         <div style="margin-bottom: 32px;">
           <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 8px;">// System Configurations</div>
-          <h2 style="font-size: 2rem; margin-bottom: 12px;">Resilient Sub-Floor Models</h2>
-          <p style="color: var(--color-slate-300); font-size: 0.95rem;">Engineered configurations tailored to floor-height clearance and sports performance criteria.</p>
+          <h2 style="font-size: 2rem; margin-bottom: 12px; color: var(--color-text-architectural);">Resilient Sub-Floor Models</h2>
+          <p style="color: var(--color-text-architectural-muted); font-size: 0.95rem;">Engineered configurations tailored to floor-height clearance and sports performance criteria.</p>
         </div>
 
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
-          <div class="cad-card">
+          <div class="cad-card-light">
             <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--color-teak-amber); margin-bottom: 8px;">SYSTEM A (FLOATING)</div>
-            <h3 style="font-size: 1.25rem; margin-bottom: 12px;">Double Resilient Runner System</h3>
-            <p style="font-size: 0.9rem; color: var(--color-slate-300); margin-bottom: 16px;">
+            <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: var(--color-text-architectural);">Double Resilient Runner System</h3>
+            <p style="font-size: 0.9rem; color: var(--color-text-architectural-muted); margin-bottom: 16px;">
               Double-crossed pine sleepers resting on conical EPDM shock pads. Offers maximum shock absorption (60%+) and eliminates structural dead spots. Ideal for professional basketball and multi-purpose arenas.
             </p>
             <a href="calculator.html" class="text-amber" style="font-size: 0.9rem; font-weight: 600;">Configure in Estimator →</a>
           </div>
 
-          <div class="cad-card">
+          <div class="cad-card-light">
             <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--color-maple-primary); margin-bottom: 8px;">SYSTEM B (FIXED ANCHORED)</div>
-            <h3 style="font-size: 1.25rem; margin-bottom: 12px;">Single Runner Anchored System</h3>
-            <p style="font-size: 0.9rem; color: var(--color-slate-300); margin-bottom: 16px;">
+            <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: var(--color-text-architectural);">Single Runner Anchored System</h3>
+            <p style="font-size: 0.9rem; color: var(--color-text-architectural-muted); margin-bottom: 16px;">
               Direct anchored pins with neoprene elastomeric shock sleeves. Designed for concrete slabs with strict floor height limits while engineered to meet EN 14904 area elasticity criteria.
             </p>
             <a href="calculator.html" class="text-amber" style="font-size: 0.9rem; font-weight: 600;">Configure in Estimator →</a>

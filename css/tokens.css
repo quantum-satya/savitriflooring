@@ -46,4 +46,12 @@
 
   /* --- Layout Max Widths --- */
   --container-max: 1240px;
+
+  /* --- Architectural Light Theme Tokens (Sprint 2) --- */
+  --color-architectural-bg: #FAF8F5;
+  --color-surface-white: #FFFFFF;
+  --color-text-architectural: #161b22;
+  --color-text-architectural-muted: #57606a;
+  --color-teak-accent: #b37d36;
+  --color-maple-accent: #dfcaa7;
 }

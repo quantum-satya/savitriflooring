@@ -275,6 +275,58 @@ ul {
   transform: translateY(-2px);
 }
 
+/* --- Architectural Light Theme Classes (Sprint 2) --- */
+.section-light {
+  background-color: var(--color-architectural-bg);
+  color: var(--color-text-architectural);
+}
+
+.section-light h1,
+.section-light h2,
+.section-light h3,
+.section-light h4,
+.section-light h5,
+.section-light h6 {
+  color: var(--color-text-architectural);
+}
+
+.section-light p,
+.section-light div,
+.section-light span,
+.section-light li {
+  color: var(--color-text-architectural-muted);
+}
+
+.cad-card-light {
+  background-color: var(--color-surface-white);
+  border: 1px solid var(--border-cad);
+  border-radius: 8px;
+  padding: var(--space-5);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.cad-card-light:hover {
+  border-color: var(--color-teak-amber);
+  transform: translateY(-2px);
+}
+
+.cad-card-light h1,
+.cad-card-light h2,
+.cad-card-light h3,
+.cad-card-light h4,
+.cad-card-light h5,
+.cad-card-light h6 {
+  color: var(--color-text-architectural);
+}
+
+.cad-card-light p,
+.cad-card-light div,
+.cad-card-light span,
+.cad-card-light li {
+  color: var(--color-text-architectural-muted);
+}
+
 .spec-table {
   width: 100%;
   border-collapse: collapse;
