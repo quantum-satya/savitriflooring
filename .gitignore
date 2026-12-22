@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors & AI Agents
+.vscode/
+.cursor/
+.opencode/
+*.swp
+
+# Node / Tooling (if ever used locally)
+node_modules/
+.env

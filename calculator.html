@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Court Area &amp; Timber Estimator — Savitri Flooring</title>
+  <meta name="description" content="Interactive Vanilla JS calculator to estimate total flooring square footage, wastage allowance, CFT/RFT timber volume, and sub-floor runner requirements for sports courts.">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Shared Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-name">Savitri Flooring</span>
+        <span class="brand-sub">Sports Timber &amp; Engineering</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="species.html">Timber Species</a>
+        <a href="systems.html">Sub-Floor Systems</a>
+        <a href="calculator.html">Estimator</a>
+        <a href="contact.html">Manufacturing &amp; Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="calculator.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;">BOQ Calculator</a>
+        <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Request Sample Kit</a>
+      </div>
+      <button class="mobile-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer">
+    <a href="index.html">Home</a>
+    <a href="species.html">Timber Species</a>
+    <a href="systems.html">Sub-Floor Systems</a>
+    <a href="calculator.html">Court &amp; Timber Estimator</a>
+    <a href="contact.html">Manufacturing &amp; Contact</a>
+  </div>
+
+  <main>
+    <!-- Page Header -->
+    <section style="padding: 60px 0; border-bottom: var(--border-cad); background: var(--color-slate-900);">
+      <div class="container">
+        <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 8px;">// Interactive BOQ Engine</div>
+        <h1 style="font-size: 2.75rem; margin-bottom: 16px;">Court Area &amp; Timber Estimator</h1>
+        <p style="color: var(--color-slate-300); font-size: 1.1rem; max-width: 750px;">
+          Select your sport preset, timber species, and sub-floor system to instantly calculate net square footage, wastage allowance, CFT/RFT timber requirements, and sub-floor material quantities.
+        </p>
+      </div>
+    </section>
+
+    <!-- Calculator Widget Section -->
+    <section style="padding: 60px 0;">
+      <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start;">
+        
+        <!-- Left Column: Inputs -->
+        <div class="cad-card" style="background: var(--color-slate-900);">
+          <h2 style="font-size: 1.25rem; margin-bottom: 24px; color: var(--color-teak-amber); font-family: var(--font-mono);">// 1. Configure Arena Parameters</h2>
+          
+          <div style="display: flex; flex-direction: column; gap: 20px;">
+            <!-- Sport Preset -->
+            <div>
+              <label style="display: block; font-size: 0.9rem; font-weight: 500; margin-bottom: 8px; color: var(--color-slate-100);">Sport Court Preset</label>
+              <select id="preset-select" style="width: 100%; padding: 12px; background: var(--color-arena-black); border: var(--border-cad); color: var(--color-slate-100); border-radius: 6px; font-size: 0.95rem;">
+                <option value="badminton_standard">BWF Badminton (Standard Playing Area - 44' x 20')</option>
+                <option value="badminton_arena">BWF Badminton (Arena with Runoff - 50' x 24')</option>
+                <option value="badminton_intl">BWF Badminton (International Tournament - 54' x 28')</option>
+                <option value="basketball_fiba">FIBA Basketball Arena (Official + Runoff - 105' x 62.3')</option>
+                <option value="basketball_hs">High School / College Basketball Court (84' x 50')</option>
+                <option value="squash_wsf">WSF International Squash Court (32' x 21')</option>
+                <option value="custom" selected>Custom Dimensions (Set length &amp; width)</option>
+              </select>
+            </div>
+
+            <!-- Custom Dimensions (Conditional) -->
+            <div id="custom-dimensions-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+              <div>
+                <label style="display: block; font-size: 0.85rem; color: var(--color-slate-300); margin-bottom: 6px;">Length (Feet)</label>
+                <input type="number" id="length-input" value="60" min="10" max="500" style="width: 100%; padding: 10px; background: var(--color-arena-black); border: var(--border-cad); color: var(--color-slate-100); border-radius: 6px; font-family: var(--font-mono);">
+              </div>
+              <div>
+                <label style="display: block; font-size: 0.85rem; color: var(--color-slate-300); margin-bottom: 6px;">Width (Feet)</label>
+                <input type="number" id="width-input" value="40" min="10" max="500" style="width: 100%; padding: 10px; background: var(--color-arena-black); border: var(--border-cad); color: var(--color-slate-100); border-radius: 6px; font-family: var(--font-mono);">
+              </div>
+            </div>
+
+            <!-- Timber Species -->
+            <div>
+              <label style="display: block; font-size: 0.9rem; font-weight: 500; margin-bottom: 8px; color: var(--color-slate-100);">Timber Species</label>
+              <select id="species-select" style="width: 100%; padding: 12px; background: var(--color-arena-black); border: var(--border-cad); color: var(--color-slate-100); border-radius: 6px; font-size: 0.95rem;">
+                <option value="teak">Burmese / Indian Sports Teak (Grade 1 Clear)</option>
+                <option value="maple">Canadian Hard Maple (Acer saccharum)</option>
+              </select>
+            </div>
+
+            <!-- Board Thickness -->
+            <div>
+              <label style="display: block; font-size: 0.9rem; font-weight: 500; margin-bottom: 8px; color: var(--color-slate-100);">Board Thickness</label>
+              <select id="thickness-select" style="width: 100%; padding: 12px; background: var(--color-arena-black); border: var(--border-cad); color: var(--color-slate-100); border-radius: 6px; font-size: 0.95rem;">
+                <option value="21" selected>21mm Standard Sports Hardwood Board</option>
+                <option value="19">19mm Compact Hardwood Board</option>
+                <option value="22">22mm Heavy-Duty Premium Board</option>
+              </select>
+            </div>
+
+            <!-- Sub-Floor System -->
+            <div>
+              <label style="display: block; font-size: 0.9rem; font-weight: 500; margin-bottom: 8px; color: var(--color-slate-100);">Sub-Floor Resilient System</label>
+              <select id="system-select" style="width: 100%; padding: 12px; background: var(--color-arena-black); border: var(--border-cad); color: var(--color-slate-100); border-radius: 6px; font-size: 0.95rem;">
+                <option value="double" selected>Double Resilient Sleeper System (Air-Cushioned)</option>
+                <option value="single">Single Runner Anchored System</option>
+              </select>
+            </div>
+
+            <!-- Wastage Slider -->
+            <div>
+              <div style="display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 8px;">
+                <span style="font-weight: 500;">Wastage &amp; End-Cutting Allowance</span>
+                <span id="wastage-val" class="mono text-amber" style="font-weight: 700;">10%</span>
+              </div>
+              <input type="range" id="wastage-slider" min="5" max="15" value="10" step="1" style="width: 100%; accent-color: var(--color-teak-amber); cursor: pointer;">
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Real-Time Output Dashboard -->
+        <div class="cad-card" style="background: var(--color-slate-900); border-color: var(--color-teak-amber);">
+          <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 12px;">// Estimated Bill of Quantities (BOQ)</div>
+          <h2 style="font-size: 1.5rem; margin-bottom: 24px;">Real-Time Timber Estimate</h2>
+
+          <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 32px;">
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
+              <span style="color: var(--color-slate-300);">Net Playing Area:</span>
+              <span id="out-net-sqft" class="mono" style="font-weight: 600;">2,400 SQFT (223.0 m²)</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
+              <span style="color: var(--color-slate-300);">Gross Ordered Area (w/ Wastage):</span>
+              <span id="out-gross-sqft" class="mono text-amber" style="font-weight: 700; font-size: 1.1rem;">2,640 SQFT (245.3 m²)</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
+              <span style="color: var(--color-slate-300);">Surface Timber Volume (CFT):</span>
+              <span id="out-cft" class="mono" style="font-weight: 600; color: var(--color-maple-primary);">187.0 CFT</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
+              <span style="color: var(--color-slate-300);">Surface Timber Running Feet (RFT):</span>
+              <span id="out-rft" class="mono" style="font-weight: 600;">14,080 RFT</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
+              <span style="color: var(--color-slate-300);">Sub-Floor Pine Runners (RFT):</span>
+              <span id="out-runners" class="mono" style="font-weight: 600;">4,224 RFT</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
+              <span style="color: var(--color-slate-300);">EPDM Shock Elastomer Pads:</span>
+              <span id="out-pads" class="mono" style="font-weight: 600;">4,224 Units</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: var(--border-cad);">
+              <span style="color: var(--color-slate-300);">Ventilation Skirting Perimeter:</span>
+              <span id="out-skirting" class="mono" style="font-weight: 600;">61 RMT (200 RFT)</span>
+            </div>
+          </div>
+
+          <button id="btn-export-boq" class="btn btn-primary" style="width: 100%; text-align: center;">
+            Export BOQ &amp; Request Official Quotation →
+          </button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="margin-bottom: 16px;">
+            <span class="brand-name">Savitri Flooring</span>
+            <span class="brand-sub">Sports Timber &amp; Engineering</span>
+          </div>
+          <p>Precision-milled sports teak and Canadian hard maple flooring systems manufactured in Kanchanpura, Rajasthan.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Timber Systems</h4>
+          <ul>
+            <li><a href="species.html">Canadian Hard Maple</a></li>
+            <li><a href="species.html">Burmese &amp; Indian Teak</a></li>
+            <li><a href="systems.html">Resilient Sub-Floors</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Sports Solutions</h4>
+          <ul>
+            <li><a href="calculator.html">BWF Badminton Courts</a></li>
+            <li><a href="calculator.html">FIBA Basketball Arenas</a></li>
+            <li><a href="calculator.html">WSF Squash Courts</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Contact</h4>
+          <p class="mono" style="color: var(--color-slate-100); font-weight: 600;">Kanchanpura, Rajasthan</p>
+          <a href="contact.html" class="btn btn-primary" style="margin-top: 12px; padding: 8px 16px; font-size: 0.85rem; width: 100%;">Request Sample Kit</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Savitri Flooring (savitriflooring.com). All rights reserved.</div>
+        <div style="display: flex; gap: 20px;">
+          <a href="index.html">Home</a>
+          <a href="species.html">Species</a>
+          <a href="systems.html">Systems</a>
+          <a href="calculator.html">Estimator</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/calculator.js"></script>
+</body>
+</html>

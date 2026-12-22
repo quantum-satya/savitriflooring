@@ -1,0 +1,336 @@
+/* --- Reset & Box Sizing --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-arena-black);
+  color: var(--color-slate-100);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* --- Typography & Utilities --- */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-slate-100);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast, 0.2s ease);
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.text-amber {
+  color: var(--color-teak-amber);
+}
+
+.text-maple {
+  color: var(--color-maple-primary);
+}
+
+/* --- Buttons & CTAs --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 12px 24px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 1px solid transparent;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--color-court-amber);
+  color: #ffffff;
+  border-color: #d15505;
+}
+
+.btn-primary:hover {
+  background-color: #f06c0a;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(227, 98, 9, 0.4);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-slate-100);
+  border-color: var(--color-slate-700);
+}
+
+.btn-outline:hover {
+  border-color: var(--color-teak-amber);
+  background-color: rgba(201, 151, 76, 0.08);
+}
+
+.btn-teak {
+  background-color: var(--color-teak-primary);
+  color: #ffffff;
+}
+.btn-teak:hover {
+  background-color: var(--color-teak-deep);
+}
+
+/* --- Site Header & Navigation --- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(13, 17, 23, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: var(--border-cad);
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.brand-logo {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--color-slate-100);
+  text-transform: uppercase;
+}
+
+.brand-sub {
+  font-size: 0.7rem;
+  color: var(--color-teak-amber);
+  font-family: var(--font-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.nav-links a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-slate-300);
+  transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--color-teak-amber);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* Mobile Hamburger */
+.mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-slate-100);
+  font-size: 1.5rem;
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  position: fixed;
+  top: 80px;
+  left: 0;
+  width: 100%;
+  background-color: var(--color-slate-900);
+  border-bottom: var(--border-cad);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transform: translateY(-120%);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 999;
+}
+
+.mobile-drawer.open {
+  transform: translateY(0);
+}
+
+.mobile-drawer a {
+  padding: var(--space-2) 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-bottom: 1px solid var(--color-slate-800);
+}
+
+/* --- Footer --- */
+.site-footer {
+  background-color: var(--color-slate-900);
+  border-top: var(--border-cad);
+  padding: var(--space-7) 0 var(--space-4);
+  margin-top: var(--space-8);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: var(--space-6);
+  margin-bottom: var(--space-7);
+}
+
+.footer-col h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: var(--space-4);
+  color: var(--color-teak-amber);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.footer-col p {
+  font-size: 0.9rem;
+  color: var(--color-slate-300);
+  margin-bottom: var(--space-3);
+}
+
+.footer-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.footer-col ul a {
+  font-size: 0.9rem;
+  color: var(--color-slate-300);
+}
+
+.footer-col ul a:hover {
+  color: var(--color-teak-amber);
+  padding-left: 4px;
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--color-slate-800);
+  padding-top: var(--space-4);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--color-slate-300);
+}
+
+/* --- Shared Cards & Tables --- */
+.cad-card {
+  background-color: var(--color-slate-900);
+  border: var(--border-cad);
+  border-radius: 8px;
+  padding: var(--space-5);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.cad-card:hover {
+  border-color: var(--color-teak-amber);
+  transform: translateY(-2px);
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--color-slate-900);
+  border: var(--border-cad);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: var(--space-5) 0;
+}
+
+.spec-table th,
+.spec-table td {
+  padding: 16px 20px;
+  text-align: left;
+  border-bottom: var(--border-cad);
+  font-size: 0.95rem;
+}
+
+.spec-table th {
+  background-color: var(--color-slate-800);
+  color: var(--color-teak-amber);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.spec-table tr:last-child td {
+  border-bottom: none;
+}
+
+.spec-table tr:hover td {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* --- Responsive Breakpoints --- */
+@media (max-width: 968px) {
+  .nav-links, .header-actions .btn {
+    display: none;
+  }
+  .mobile-toggle {
+    display: block;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-5);
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: var(--space-2);
+    text-align: center;
+  }
+}
