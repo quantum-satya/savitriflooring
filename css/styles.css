@@ -310,6 +310,54 @@ ul {
   background-color: rgba(255, 255, 255, 0.02);
 }
 
+/* --- Utility Grids --- */
+.grid-2-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+.grid-3-col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.grid-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+/* Table horizontal scroll wrapper */
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Small button variant for header/footer actions (token-driven) */
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 0.85rem;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.mt-3 {
+  margin-top: 12px;
+}
+
+/* Small form field pair grid (stacks on mobile) */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
 /* --- Responsive Breakpoints --- */
 @media (max-width: 968px) {
   .nav-links, .header-actions .btn {
@@ -322,6 +370,10 @@ ul {
     grid-template-columns: 1fr 1fr;
     gap: var(--space-5);
   }
+  .grid-hero {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
 }
 
 @media (max-width: 640px) {
@@ -332,5 +384,13 @@ ul {
     flex-direction: column;
     gap: var(--space-2);
     text-align: center;
+  }
+  .grid-2-col {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+  .grid-3-col {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
   }
 }
