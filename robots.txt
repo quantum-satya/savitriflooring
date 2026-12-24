@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://savitriflooring.com/sitemap.xml
