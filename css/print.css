@@ -1,0 +1,297 @@
+/* SF-S4-003 — Print Stylesheet for Technical Specification Sheets
+ * Target: A4 portrait, professional technical output
+ * Sources: species.html, systems.html
+ * No PDF libraries, no external dependencies, native window.print() only
+ */
+
+/* Page setup */
+@page {
+  size: A4 portrait;
+  margin: 20mm 15mm 20mm 15mm;
+  /* Prevent widow/orphan headings */
+  orphans: 3;
+  widows: 3;
+}
+
+/* Base typography for print */
+body {
+  font-family: var(--font-sans), system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  background: #fff;
+  color: var(--color-slate-100);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* Hide screen-only elements */
+@media print {
+  /* Navigation and interactive elements */
+  nav,
+  .mobile-toggle,
+  .mobile-drawer,
+  .header-actions,
+  .footer-bottom,
+  .footer-grid > :not(:first-child),
+  .brand-sub,
+  [class*="btn-"],
+  [class*="cta-"],
+  [class*="cta"],
+  .mobile-toggle,
+  button[aria-label*="Toggle"],
+  a.btn,
+  a.button,
+  .section-light > .container > :last-child,
+  
+  /* WhatsApp widgets/floats (if present) */
+  .whatsapp-float,
+  [class*="whatsapp-"],
+  .fixed,
+  .sticky,
+  
+  /* Decorative screen-only shadows/animations */
+  [class*="shadow-"],
+  [class*="animate-"],
+  [class*="transition-"],
+  
+  /* Project/stock placeholders to hide */
+  [class*="placeholder-"],
+  [class*="stock-"],
+  [class*="project-slot"],
+  .cad-card-light[data-endpoint=""],
+  
+  /* CTA buttons that shouldn't print */
+  .btn-primary.btn-block,
+  
+  /* Remove overflow-hidden containers that clip content */
+  overflow-x: hidden,
+  overflow-y: hidden,
+  
+  /* Hide form elements and inputs */
+  input,
+  select,
+  textarea,
+  button[type="submit"],
+  button[type="button"]:not(.print-special),
+  
+  /* SVG/clipping groups that may crop */
+  .clip-path,
+  [clip-path],
+  
+  /* Skip link if present */
+  .skip-link,
+  
+  /* Don't show the print button itself */
+  .print-btn,
+  
+  /* Remove any remaining decorative elements */
+  .decoration,
+  .tag,
+  .label–[screen-only] {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    width: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+  }
+  
+  /* Exception: WhatsApp number and branding must remain */
+  .brand-logo,
+  .brand-name,
+  .brand-sub,
+  .spec-whatsapp,
+  footer .footer-col:first-child p,
+  .spec-source-url {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Show print button only in screen view */
+@media screen {
+  .print-btn {
+    display: inline-block;
+    margin: 16px 0;
+  }
+}
+
+/* A4 portrait content container */
+.print-content {
+  max-width: 210mm;
+  margin: 0 auto;
+}
+
+/* Table printing */
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.5em;
+  page-break-inside: auto;
+}
+
+.spec-table thead {
+  display: table-header-group;
+  /* Repeat table header on each page break */
+  border-bottom: 2px solid var(--border-cad);
+}
+
+.spec-table th,
+.spec-table td {
+  border: 1px solid var(--border-cad);
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  page-break-inside: avoid;
+}
+
+.spec-table th {
+  background: var(--color-slate-900);
+  color: var(--color-teak-amber);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  page-break-after: avoid;
+}
+
+.spec-table td {
+  background: var(--color-slate-900);
+  color: var(--color-slate-100);
+  vertical-align: top;
+}
+
+.spec-table th:first-child,
+.spec-table td:first-child {
+  font-weight: 600;
+  padding-left: 10px;
+}
+
+/* SVG scaling in print */
+svg {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  display: block !important;
+  margin: 0 auto !important;
+}
+
+/* Ensure SVG content scales within printable width */
+svg * {
+  width: auto !important;
+  height: auto !important;
+}
+
+/* Remove viewBox constraints that may clip */
+svg[viewBox] {
+  overflow: visible !important;
+}
+
+/* Headings and sections */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-text-architectural);
+  page-break-after: avoid;
+  margin-top: 1.5em;
+  margin-bottom: 0.8em;
+}
+
+/* Ensure technical content flows naturally across pages */
+.section-light,
+.section,
+.cad-card-light,
+.cad-card {
+  break-inside: avoid;
+  margin: 0 0 1.5em;
+}
+
+/* Prevent isolated headings at page bottoms */
+h1, h2, h3 {
+  orphans: 3;
+  widows: 3;
+}
+
+/* Company branding preservation */
+.brand-name,
+.brand-sub,
+footer .footer-col:first-child p {
+  color: var(--color-slate-100) !important;
+  font-weight: normal !important;
+}
+
+/* Technical disclaimer preservation */
+.spec-disclaimer,
+footer p:last-of-type {
+  font-size: 0.75rem;
+  color: var(--color-slate-300) !important;
+  margin-top: 1em;
+  page-break-before: auto;
+}
+
+/* Source URL preservation */
+.spec-source-url {
+  font-size: 0.7rem;
+  color: var(--color-slate-400) !important;
+  margin-top: 0.5em;
+  word-break: break-all;
+}
+
+/* Ensure no horizontal overflow */
+.table-responsive,
+overflow-x: visible {
+  overflow-x: visible !important;
+  overflow-y: visible !important;
+}
+
+/* List items in print */
+ul,
+ol {
+  margin: 0 0 1em 20px;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 0.3em;
+  page-break-inside: avoid;
+}
+
+/* Link preservation (if any remain visible) */
+a[href] {
+  color: var(--color-teak-amber) !important;
+  text-decoration: underline !important;
+}
+
+/* SVG images - ensure they scale properly */
+img,
+picture,
+svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Remove any remaining fixed heights that may cause issues */
+[style*="height:"],
+[style*="min-height:"],
+[style*="max-height:"] {
+  height: auto !important;
+}
+
+/* Ensure the six-layer SVG diagram remains legible */
+svg[viewBox="0 0 900 460"] {
+  width: 100% !important;
+}
+
+/* System configuration cards */
+.cad-card-light,
+.cad-card {
+  border: 1px solid var(--border-cad) !important;
+  background: var(--color-surface-white) !important;
+  color: var(--color-slate-100) !important;
+}
+
+/* Remove any remaining inline styles that may cause print issues */
+[style*="display: none"],
+[style*="display:none"] {
+  display: block !important;
+}
