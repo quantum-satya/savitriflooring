@@ -1,0 +1,193 @@
+/* Supporting pages inherit the approved showroom shell and palette. */
+.guide-intro {
+  padding-block: 32px;
+  background: var(--arena);
+  color: white;
+}
+.guide h1 { margin: 0 0 10px; font-size: clamp(1.85rem, 3.4vw, 2.65rem); }
+.guide h2 { font-size: clamp(1.4rem, 2.25vw, 1.8rem); }
+.guide h3 { color: inherit; margin-top: 18px; }
+.guide-intro p { color: var(--timber); }
+.guide-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin-top: 18px;
+  font-size: .95rem;
+  font-weight: 600;
+}
+.guide-links a, .guide-related a {
+  text-decoration: underline 2px var(--gold);
+  text-underline-offset: 4px;
+  font-weight: 600;
+}
+.guide-links a:hover, .guide-related a:hover { text-decoration-color: currentColor; }
+.guide-band { padding-block: 36px; }
+.guide-band:nth-child(even) { background: var(--ivory); }
+.guide-band p { color: var(--secondary); margin-top: 12px; max-width: 84ch; }
+.guide-pair, .guide-row, .guide-contact, .guide-gallery, .guide-layers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.guide-card {
+  background: white;
+  padding: clamp(16px, 2vw, 28px);
+  border: 1px solid var(--timber);
+  border-radius: 6px;
+}
+.guide-card img, .guide-pair figure img {
+  aspect-ratio: 2.5;
+  object-fit: cover;
+  background: var(--ivory);
+  border-radius: 4px;
+}
+.guide-pair figure { position: relative; align-self: center; }
+.guide-pair figure img { object-fit: contain; }
+.guide-pair figcaption {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background: white;
+  padding: 2px 6px;
+  font-size: .83rem;
+}
+.guide-card :is(img, figure) + h2 { margin-top: 20px; }
+.guide-card i { color: var(--secondary); }
+.guide-table {
+  margin-top: 22px;
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  text-align: left;
+  font-size: .97rem;
+}
+.guide-table :is(td, th) {
+  border: 1px solid var(--timber);
+  padding: 12px 16px;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.guide-table thead { background: var(--timber); }
+.guide-table tbody { background: white; }
+.guide-table tbody th { background: var(--ivory); }
+.guide-print { text-align: center; padding-block: 28px; }
+.guide button { cursor: pointer; font-family: inherit; }
+.guide .showroom-button:hover { border-color: var(--navy); }
+
+/* The diagram and component list share layer order, starting at the slab. */
+.guide-diagram svg {
+  display: block;
+  width: min(100%, 920px);
+  margin: 0 auto;
+  height: auto;
+}
+.guide-diagram text { font: 600 16px var(--font-sans); fill: var(--navy); pointer-events: none; }
+.guide-diagram rect { fill: var(--timber); cursor: pointer; }
+.guide-diagram rect:nth-of-type(odd) { fill: #d6be99; }
+.guide-diagram rect:first-of-type, .guide-diagram rect:last-of-type { fill: var(--arena); }
+.guide-diagram text:first-of-type, .guide-diagram text:last-of-type { fill: white; }
+.guide-diagram rect:is(.selected, :hover) { stroke: var(--gold); stroke-width: 5px; }
+.guide-layers {
+  list-style: none;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.guide-layers li { padding: 14px; background: white; border-left: 4px solid var(--timber); }
+.guide-layers li:has([aria-pressed="true"]) { border-color: var(--gold); background: var(--timber); }
+.guide-layers button {
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+}
+.guide-layers button:hover { text-decoration: underline; }
+.guide-layers p { font-size: .94rem; margin-top: 4px; }
+
+/* Manufacturing gallery and form controls */
+.guide-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 24px; }
+.guide-gallery img { aspect-ratio: 1.45; object-fit: cover; border-radius: 4px; background: white; }
+.guide-gallery img[src$=".webp"] { object-fit: contain; }
+.guide-gallery figcaption { font-weight: 600; margin-top: 8px; font-size: .94rem; }
+.guide-contact { grid-template-columns: 1fr 2fr; gap: 5%; }
+.guide form { scroll-margin-top: 18px; }
+.guide-row { gap: 16px; }
+.guide-wide { grid-column: 1 / -1; }
+.guide-fields { display: grid; gap: 16px; align-content: start; }
+.guide-fields > *, .guide-row > * { min-width: 0; }
+.guide label { display: block; font-size: .94rem; font-weight: 600; margin-bottom: 5px; }
+.guide :is(input, select, textarea) {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  font: inherit;
+  line-height: 1.4;
+  color: var(--navy);
+  background: white;
+  border: 1px solid #788691;
+  border-radius: 4px;
+}
+.guide input[type="range"] { padding: 0; accent-color: var(--arena); }
+.guide textarea { resize: vertical; }
+.guide :is(input, textarea)::placeholder { color: var(--secondary); }
+.guide-results dl { margin-block: 18px; font-variant-numeric: tabular-nums; }
+.guide-results dl div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  justify-content: space-between;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--timber);
+}
+.guide-results dd { font-weight: 700; }
+.guide-results p, .guide [role="status"] { font-size: .92rem; }
+.guide [role="status"]:empty { display: none; }
+.guide [role="status"]:not(:empty) { margin-top: 12px; font-weight: 600; }
+.guide-row .showroom-actions { margin-top: 0; }
+.guide-outline { color: var(--navy); border-color: currentColor; background: transparent; }
+
+@media (max-width: 920px) {
+  .guide-contact, .guide-pair:has(.guide-fields) { grid-template-columns: 1fr; gap: 20px; }
+  .guide-gallery, .guide-layers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media screen and (max-width: 720px) {
+  .guide-pair, .guide form, .guide-layers { grid-template-columns: 1fr; }
+  .guide-band, .guide-intro { padding-block: 26px; }
+  .guide-gallery { gap: 14px; }
+  .guide-table { font-size: .88rem; line-height: 1.42; }
+  .guide-table :is(th, td) { padding: 9px 6px; }
+  .guide-links { gap: 10px 16px; }
+  .guide-results dl div { flex-direction: column; }
+  .guide-diagram text { font-size: 35px; dominant-baseline: central; }
+  .guide-diagram rect:not(:first-of-type) { height: 43px; }
+}
+@media print {
+  .guide .showroom-header, .guide-links, .guide-print, .guide-hint, .guide-related, .guide-intro p,
+  .guide .showroom-footer a:not([href^="https:"]), .guide-pair img, .guide-pair figure { display: none; }
+  .guide .showroom-wrap { width: 100%; }
+  .guide .showroom-strip, .guide-intro, .guide-band, .guide .showroom-footer {
+    background: white;
+    color: var(--navy);
+    padding-block: 3pt;
+  }
+  .guide, .guide .guide-band p, .guide .guide-table { font-size: 9pt; line-height: 1.32; }
+  .guide :is(h1, h2, h3, p) { margin: 4pt 0; }
+  .guide h1 { font-size: 18pt; }
+  .guide h2 { font-size: 13pt; }
+  .guide .guide-pair { gap: 8pt; }
+  .guide .guide-pair:has(> figure) { display: block; }
+  .guide .guide-band { background: white; }
+  .guide :is(article, tr, .guide-layers li) { break-inside: avoid; }
+  .guide .guide-card, .guide .guide-table :is(td, th) { padding: 5pt; }
+  .guide-diagram { width: 80%; margin: auto; }
+  .guide-diagram rect.selected { stroke: none; }
+  .guide-layers li:has([aria-pressed="true"]) { background: white; border-color: var(--timber); }
+  .guide-layers { grid-template-columns: repeat(3, 1fr); gap: 5pt; margin: 0; }
+  .guide-layers li { padding: 4pt; }
+  .guide .showroom-footer { break-inside: avoid; font-size: 8pt; }
+  .guide .showroom-footer p { margin: 0; }
+  .guide .showroom-footer :is(strong, a) { color: var(--navy) !important; }
+}

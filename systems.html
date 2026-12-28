@@ -4,294 +4,145 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sub-Floor &amp; Court Systems — Savitri Flooring</title>
-  <meta name="description" content="Technical breakdown of single and double runner resilient sub-floors, EPDM shock-pad layers, expansion gaps, and FIBA/BWF/WSF court-marking standards.">
+  <meta name="description" content="Explore the layers beneath the playing surface and compare runner configurations.">
   <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/styles.css">  <link rel="stylesheet" href="css/print.css" media="screen,print">
-
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/showroom.css?v=004b-r2">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <link rel="stylesheet" href="css/showroom-pages.css">
 </head>
-<body>
-
-  <!-- Shared Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand-logo">
-        <span class="brand-name">Savitri Flooring</span>
-        <span class="brand-sub">Sports Timber &amp; Engineering</span>
-      </a>
-      <nav class="nav-links">
+<body class="showroom-page guide">
+  <header>
+    <div class="showroom-strip">
+      <div class="showroom-wrap">SAVITRI TIMBERS PVT. LTD.</div>
+    </div>
+    <div class="showroom-wrap showroom-header">
+      <a class="showroom-brand" href="index.html">SAVITRI <span>FLOORING</span></a>
+      <button class="showroom-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+      <nav id="navigation" class="showroom-nav" aria-label="Main">
         <a href="index.html">Home</a>
-        <a href="species.html">Timber Species</a>
-        <a href="systems.html">Sub-Floor Systems</a>
-        <a href="calculator.html">Estimator</a>
-        <a href="contact.html">Manufacturing &amp; Contact</a>
+        <a href="index.html#sports" aria-current="location">Sports</a>
+        <a href="index.html#products">Products</a>
+        <a href="index.html#manufacturing">Manufacturing</a>
+        <a href="index.html#about">About Us</a>
+        <a href="contact.html">Contact</a>
       </nav>
-      <div class="header-actions">
-        <a href="calculator.html" class="btn btn-outline btn-sm">BOQ Calculator</a>
-        <a href="contact.html" class="btn btn-primary btn-sm">Request Sample Kit</a>
-      </div>
-      <button class="mobile-toggle" aria-label="Toggle navigation">☰</button>
     </div>
   </header>
-
-  <!-- Mobile Drawer -->
-  <div class="mobile-drawer">
-    <a href="index.html">Home</a>
-    <a href="species.html">Timber Species</a>
-    <a href="systems.html">Sub-Floor Systems</a>
-    <a href="calculator.html">Court &amp; Timber Estimator</a>
-    <a href="contact.html">Manufacturing &amp; Contact</a>
-    <div style="display: flex; gap: 10px; margin-top: 15px;">
-      <a href="calculator.html" class="btn btn-outline" style="flex:1; text-align:center;">Estimator</a>
-      <a href="contact.html" class="btn btn-primary" style="flex:1; text-align:center;">Sample Kit</a>
-    </div>
-  </div>
-
   <main>
-    <!-- Page Header -->
-    <section style="padding: 60px 0; border-bottom: var(--border-cad); background: var(--color-slate-900);">
-      <div class="container">
-        <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 8px;">// Sub-Floor Engineering</div>
-        <h1 style="font-size: 2.75rem; margin-bottom: 16px;">Resilient Sub-Floor &amp; Court Systems</h1>
-        <p style="color: var(--color-slate-300); font-size: 1.1rem; max-width: 750px;">
-          Explore our EN 14904-engineered air-cushioned sleeper systems, EPDM elastomer shock-pad integration, and international court marking specifications.
-        </p>
+    <div class="guide-intro">
+      <div class="showroom-wrap">
+        <h1>Sub-Floor &amp; Court Systems</h1>
+        <p>Explore the layers beneath the playing surface and compare runner configurations.</p>
       </div>
-    </section>
-
-    <!-- Sub-Floor Cross Section Breakdown -->
-    <section class="section-light" style="padding: 80px 0;">
-      <div class="container">
-        <div style="text-align: center; max-width: 750px; margin: 0 auto 48px;">
-          <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 8px;">// Structural Cross-Section</div>
-          <h2 style="font-size: 2.25rem; margin-bottom: 16px; color: var(--color-text-architectural);">The 6-Layer Engineered Assembly</h2>
-          <p style="color: var(--color-text-architectural-muted);">Designed to absorb impact shock, prevent joint injuries, and guarantee uniform ball bounce across the entire arena surface.</p>
-        </div>
-
-        <div style="max-width: 900px; margin: 0 auto;">
-          <!-- SVG Sub-Floor Cross-Section -->
-          <svg viewBox="0 0 900 460" style="width: 100%; height: auto; margin: 0 auto 32px; display: block;">
+    </div>
+    <section class="guide-band">
+      <div class="showroom-wrap">
+        <h2>Six-Layer Floor Assembly</h2>
+        <p class="guide-hint">Select a layer in the drawing or the component list to highlight it.</p>
+        <div class="guide-diagram">
+          <svg viewBox="0 0 900 460" role="img" aria-label="Six-layer floor section, from concrete slab to lacquer">
             <!-- Layer 1 (bottom): Concrete Slab + Vapor Barrier -->
             <rect x="50" y="330" width="800" height="80" fill="#161b22" rx="0"/>
             <text x="450" y="380" text-anchor="middle" font-family="var(--font-mono)" font-size="0.75rem" fill="#faf8f5">Layer 1: 250-Micron Vapor Barrier over Screeded Concrete Slab (±2mm/3m)</text>
-            
+
             <!-- Layer 2: EPDM Air-Cushion Pads -->
             <rect x="50" y="280" width="800" height="30" fill="#e36209" rx="0"/>
             <text x="450" y="302" text-anchor="middle" font-family="var(--font-mono)" font-size="0.7rem" fill="#ffffff">Layer 2: 19mm Conical EPDM Air-Cushion Elastomer Pads</text>
-            
+
             <!-- Layer 3: Lower SYP Sleeper Runner -->
             <rect x="50" y="230" width="800" height="30" fill="#8b949e" rx="0"/>
             <text x="450" y="252" text-anchor="middle" font-family="var(--font-mono)" font-size="0.7rem" fill="#161b22">Layer 3: Lower Cross-Batten Imported SYP Sleeper Runner (45×70mm)</text>
-            
+
             <!-- Layer 4: Upper SYP Sleeper Runner -->
             <rect x="50" y="180" width="800" height="30" fill="#6e7781" rx="0"/>
             <text x="450" y="202" text-anchor="middle" font-family="var(--font-mono)" font-size="0.7rem" fill="#161b22">Layer 4: Upper Kiln-Dried Imported SYP Sleeper Runner (45×70mm)</text>
-            
-            <!-- Layer 5: 21mm T&G Surface Board -->
+
+            <!-- Layer 5: 21mm T&amp;G Surface Board -->
             <rect x="50" y="130" width="800" height="30" fill="#b37d36" rx="0"/>
-            <text x="450" y="152" text-anchor="middle" font-family="var(--font-mono)" font-size="0.7rem" fill="#161b22">Layer 5: 21mm T&G Surface Board (Imported African Teak / Canadian Hard Maple)</text>
-            
+            <text x="450" y="152" text-anchor="middle" font-family="var(--font-mono)" font-size="0.7rem" fill="#161b22">Layer 5: 21mm T&amp;G Surface Board (Imported African Teak / Canadian Hard Maple)</text>
+
             <!-- Layer 6: Anti-Skid PU Lacquer (top) -->
             <rect x="50" y="80" width="800" height="30" fill="#238636" rx="0"/>
             <text x="450" y="102" text-anchor="middle" font-family="var(--font-mono)" font-size="0.7rem" fill="#ffffff">Layer 6: Anti-Skid PU Sports Lacquer (2-Coat DIN 18032-2 Spec)</text>
           </svg>
-          
-          <!-- Layer key below SVG -->
-          <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; font-size: 0.8rem;">
-            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #161b22; color: #faf8f5;">
-              <rect x="0" y="0" width="12" height="12" fill="#161b22"/><span>Layer 1: Vapor Barrier + Slab</span>
-            </div>
-            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #e36209; color: #ffffff;">
-              <rect x="0" y="0" width="12" height="12" fill="#e36209"/><span>Layer 2: EPDM Air-Cushion Pads</span>
-            </div>
-            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #8b949e; color: #161b22;">
-              <rect x="0" y="0" width="12" height="12" fill="#8b949e"/><span>Layer 3: Lower SYP Sleeper</span>
-            </div>
-            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #6e7781; color: #161b22;">
-              <rect x="0" y="0" width="12" height="12" fill="#6e7781"/><span>Layer 4: Upper SYP Sleeper</span>
-            </div>
-            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #b37d36; color: #161b22;">
-              <rect x="0" y="0" width="12" height="12" fill="#b37d36"/><span>Layer 5: T&G Surface Board</span>
-            </div>
-            <div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px; border-radius: 4px; background: #238636; color: #ffffff;">
-              <rect x="0" y="0" width="12" height="12" fill="#238636"/><span>Layer 6: PU Anti-Skid Lacquer</span>
-            </div>
-          </div>
         </div>
+        <ol class="guide-layers">
+          <li>
+            <button type="button" aria-pressed="false">1. Concrete slab and vapor barrier</button>
+            <p>A 250-micron sheet separates the floor from the screeded slab. Slab flatness: ±2 mm over 3 m.</p>
+          </li>
+          <li>
+            <button type="button" aria-pressed="false">2. EPDM shock pads</button>
+            <p>19 mm conical elastomer pads support the lower sleepers.</p>
+          </li>
+          <li>
+            <button type="button" aria-pressed="false">3. Lower SYP runners</button>
+            <p>45 × 70 mm imported Southern Yellow Pine forms the lower cross-batten grid.</p>
+          </li>
+          <li>
+            <button type="button" aria-pressed="false">4. Upper SYP runners</button>
+            <p>A second course of 45 × 70 mm kiln-dried sleepers crosses the lower runners.</p>
+          </li>
+          <li>
+            <button type="button" aria-pressed="false">5. Hardwood surface</button>
+            <p>21 mm tongue-and-groove African Teak or Canadian Hard Maple boards form the playing surface.</p>
+          </li>
+          <li>
+            <button type="button" aria-pressed="false">6. PU sports lacquer</button>
+            <p>Two coats of anti-skid polyurethane finish the hardwood surface.</p>
+          </li>
+        </ol>
       </div>
     </section>
-
-    <!-- Sub-Floor System Types -->
-    <section style="padding: 60px 0; background-color: var(--color-slate-900); border-top: var(--border-cad);">
-      <div class="container">
-        <div style="margin-bottom: 32px;">
-          <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 8px;">// System Configurations</div>
-          <h2 style="font-size: 2rem; margin-bottom: 12px; color: var(--color-text-architectural);">Resilient Sub-Floor Models</h2>
-          <p style="color: var(--color-text-architectural-muted); font-size: 0.95rem;">Engineered configurations tailored to floor-height clearance and sports performance criteria.</p>
-        </div>
-
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
-          <div class="cad-card-light">
-            <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--color-teak-amber); margin-bottom: 8px;">SYSTEM A (FLOATING)</div>
-            <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: var(--color-text-architectural);">Double Resilient Runner System</h3>
-            <p style="font-size: 0.9rem; color: var(--color-text-architectural-muted); margin-bottom: 16px;">
-              Double-crossed pine sleepers resting on conical EPDM shock pads. Offers maximum shock absorption (60%+) and eliminates structural dead spots. Ideal for professional basketball and multi-purpose arenas.
-            </p>
-            <a href="calculator.html" class="text-amber" style="font-size: 0.9rem; font-weight: 600;">Configure in Estimator →</a>
-          </div>
-
-          <div class="cad-card-light">
-            <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--color-maple-primary); margin-bottom: 8px;">SYSTEM B (FIXED ANCHORED)</div>
-            <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: var(--color-text-architectural);">Single Runner Anchored System</h3>
-            <p style="font-size: 0.9rem; color: var(--color-text-architectural-muted); margin-bottom: 16px;">
-              Direct anchored pins with neoprene elastomeric shock sleeves. Designed for concrete slabs with strict floor height limits while engineered to meet EN 14904 area elasticity criteria.
-            </p>
-            <a href="calculator.html" class="text-amber" style="font-size: 0.9rem; font-weight: 600;">Configure in Estimator →</a>
-          </div>
-        </div>
+    <section class="showroom-wrap guide-band guide-pair">
+      <article>
+        <h2>Imported Southern Yellow Pine</h2>
+        <p>We use kiln-dried SYP runners with a 45 × 70 mm section and a target moisture content of 8–10%.</p>
+        <h3>Double runner · floating</h3>
+        <p>Two crossed layers of sleepers rest on conical EPDM pads, as shown above.</p>
+        <h3>Single runner · anchored</h3>
+        <p>Anchoring pins with neoprene sleeves secure a single layer of sleepers where floor height is limited.</p>
+        <p class="guide-related"><a href="species.html">Compare timber profiles</a> or <a href="calculator.html">estimate runner quantities</a>.</p>
+      </article>
+      <figure>
+        <img src="assets/images/showroom/runners.svg" alt="Parallel Southern Yellow Pine runners">
+        <figcaption>Illustration</figcaption>
+      </figure>
+    </section>
+    <section class="guide-band">
+      <div class="showroom-wrap guide-pair">
+        <article>
+          <h2>Installation Specifications</h2>
+          <p>Leave a 15–20 mm perimeter gap for seasonal timber movement. Two-piece slotted Teak or Maple skirting covers the gap and allows under-floor ventilation.</p>
+          <p>Two-component polyurethane paint is used for badminton (BWF), basketball (FIBA) and squash (WSF) court markings.</p>
+        </article>
+        <article>
+          <h2>Project Supply</h2>
+          <p><strong>Assam:</strong> Canadian Hard Maple and imported SYP runners supplied for approximately seven stadiums.</p>
+          <p><strong>Dehradun, Uttarakhand:</strong> 6,400 sq.ft of Canadian Hard Maple supplied to a sports academy.</p>
+        </article>
       </div>
     </section>
-
-    <!-- Perimeter Expansion & Ventilation -->
-    <section style="padding: 80px 0;">
-      <div class="container grid-2-col">
-        <div>
-          <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 8px;">// Perimeter Engineering</div>
-          <h2 style="font-size: 2rem; margin-bottom: 16px;">Expansion Gaps &amp; Ventilation Skirting</h2>
-          <p style="color: var(--color-slate-300); margin-bottom: 20px;">
-            Wood expands and contracts with ambient humidity changes. We mandate a 15mm to 20mm perimeter expansion gap around all arena walls, concealed beneath solid teak or maple 2-piece slotted ventilation skirting.
-          </p>
-          <ul style="display: flex; flex-direction: column; gap: 12px; font-size: 0.95rem; color: var(--color-slate-300);">
-            <li>✓ <strong>Continuous Air Circulation:</strong> Slotted skirting enables passive under-floor air movement, preventing moisture buildup.</li>
-            <li>✓ <strong>Thermal Movement Clearance:</strong> Accommodates seasonal timber expansion without buckling or crowning.</li>
-          </ul>
-        </div>
-        <div class="cad-card" style="background: var(--color-slate-900); padding: 30px;">
-          <h3 style="font-size: 1.2rem; margin-bottom: 16px; color: var(--color-teak-amber);">Court Marking Compliance</h3>
-          <p style="color: var(--color-slate-300); font-size: 0.9rem; margin-bottom: 20px;">
-            We apply official polyurethane game lines for Badminton (BWF), Basketball (FIBA), and Squash (WSF) using high-adhesion two-component sports paints that flex with the timber surface.
-          </p>
-          <a href="calculator.html" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Calculate Court BOQ Now</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Supplied & Installed Projects Showcase -->
-    <section class="section-light" style="padding: 80px 0; background: var(--color-slate-900);">
-      <div class="container">
-        <div style="text-align: center; max-width: 800px; margin: 0 auto 48px;">
-          <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 8px;">// Project Register</div>
-          <h2 style="font-size: 2rem; margin-bottom: 16px; color: var(--color-text-architectural);">Supplied &amp; Installed Projects</h2>
-          <p style="color: var(--color-text-architectural-muted); font-size: 1rem; text-align: center; margin-bottom: 24px;">Verified regional supply milestones and completed sports flooring execution across India.</p>
-        </div>
-
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; max-width: 900px; margin: 0 auto;">
-          <!-- Assam Milestone -->
-          <div class="cad-card-light">
-            <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-maple-primary); text-transform: uppercase; margin-bottom: 8px;">Assam Multi-Stadium Supply</div>
-            <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: var(--color-text-architectural);">Canadian Hard Maple &amp; Sub-Floor Systems</h3>
-            <p style="font-size: 0.9rem; color: var(--color-text-architectural-muted); margin-bottom: 16px;">Precision-milled Canadian Hard Maple and Imported SYP sleeper runner sub-floor supply for approximately 7 stadium projects across Assam, serving elite multi-sport infrastructure development.</p>
-            <div style="display: flex; gap: 6px; margin-top: 12px; font-size: 0.85rem;">
-              <span style="color: var(--color-maple-primary); font-weight: bold;">~7 stadiums</span>
-            </div>
-          </div>
-
-          <!-- Dehradun Milestone -->
-          <div class="cad-card-light">
-            <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-maple-primary); text-transform: uppercase; margin-bottom: 8px;">Dehradun Delivery</div>
-            <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: var(--color-text-architectural);">6,400 sq.ft Canadian Hard Maple</h3>
-            <p style="font-size: 0.9rem; color: var(--color-text-architectural-muted); margin-bottom: 16px;">Completed supply milestone of 6,400 sq.ft Canadian Hard Maple for a premier sports academy in Dehradun, Uttarakhand.</p>
-            <div style="display: flex; gap: 6px; margin-top: 12px; font-size: 0.85rem;">
-              <span style="color: var(--color-maple-primary); font-weight: bold;">6,400 sq.ft</span>
-            </div>
-          </div>
-
-          <!-- Placeholder Cards -->
-          <div class="cad-card-light">
-            <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 8px;">Project Slot</div>
-            <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: var(--color-text-architectural);">[Project Slot -- To Be Added]</h3>
-            <p style="font-size: 0.9rem; color: var(--color-text-architectural-muted); margin-bottom: 16px;">Ready for your verified project register entry.</p>
-            <div style="display: flex; gap: 6px; margin-top: 12px; font-size: 0.85rem;">
-              <span style="color: var(--color-teak-amber);">●</span>
-            </div>
-          </div>
-
-          <div class="cad-card-light">
-            <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 8px;">Project Slot</div>
-            <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: var(--color-text-architectural);">[Project Slot -- To Be Added]</h3>
-            <p style="font-size: 0.9rem; color: var(--color-text-architectural-muted); margin-bottom: 16px;">Ready for your verified project register entry.</p>
-            <div style="display: flex; gap: 6px; margin-top: 12px; font-size: 0.85rem;">
-              <span style="color: var(--color-teak-amber);">●</span>
-            </div>
-          </div>
-
-          <div class="cad-card-light">
-            <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--color-teak-amber); text-transform: uppercase; margin-bottom: 8px;">Project Slot</div>
-            <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: var(--color-text-architectural);">[Project Slot -- To Be Added]</h3>
-            <p style="font-size: 0.9rem; color: var(--color-text-architectural-muted); margin-bottom: 16px;">Ready for your verified project register entry.</p>
-            <div style="display: flex; gap: 6px; margin-top: 12px; font-size: 0.85rem;">
-              <span style="color: var(--color-teak-amber);">●</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
+    <div class="guide-print showroom-wrap">
+      <button type="button" class="showroom-button print-btn" onclick="window.print()">Print / Save Technical Spec Sheet (PDF)</button>
+    </div>
   </main>
-
-  <!-- Shared Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <div class="brand-logo" style="margin-bottom: 16px;">
-            <span class="brand-name">Savitri Flooring</span>
-            <span class="brand-sub">Sports Timber &amp; Engineering</span>
-          </div>
-          <p>Precision-milled sports timber and Canadian hard maple flooring systems, engineered and milled to EN 14904 & DIN 18032-2 performance specifications, manufactured in Shri Madhopur / Kanchanpura, Rajasthan.</p>
-        </div>
-        <div class="footer-col">
-          <h4>Timber Systems</h4>
-          <ul>
-            <li><a href="species.html">Canadian Hard Maple</a></li>
-            <li><a href="species.html">Imported African Teak</a></li>
-            <li><a href="systems.html">Resilient Sub-Floors</a></li>
-            <li><a href="systems.html">DIN 18032-2 Spec Coatings</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Sports Solutions</h4>
-          <ul>
-            <li><a href="calculator.html">BWF Badminton Courts</a></li>
-            <li><a href="calculator.html">FIBA Basketball Arenas</a></li>
-            <li><a href="calculator.html">WSF Squash Courts</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Quick Contact</h4>
-          <p class="mono" style="color: var(--color-slate-100); font-weight: 600;">Shri Madhopur / Kanchanpura, Rajasthan</p>
-          <p class="mono spec-whatsapp" style="color: var(--color-slate-100); font-weight: 600;">+91 (Factory Direct)</p>
-          <a href="contact.html" class="btn btn-primary btn-sm btn-block" style="margin-top: 12px;">Request Sample Kit</a>
-        </div>
+  <footer class="showroom-footer" id="about">
+    <div class="showroom-wrap">
+      <div>
+        <strong>SAVITRI TIMBERS PVT. LTD.</strong>
+        <p>Shri Madhopur / Kanchanpura, Rajasthan, India</p>
+        <p>Engineered and milled to EN 14904 &amp; DIN 18032-2 performance specifications.</p>
+        <p>© 2026 Savitri Flooring</p>
       </div>
-      <div class="footer-bottom">
-        <div>&copy; 2026 Savitri Flooring (savitriflooring.com). All rights reserved.</div>
-        <div style="display: flex; gap: 20px;">
-          <a href="index.html">Home</a>
-          <a href="species.html">Species</a>
-          <a href="systems.html">Systems</a>
-          <a href="calculator.html">Estimator</a>
-          <a href="contact.html">Contact</a>
-        </div>
+      <div>
+        <a href="contact.html">Contact our team</a>
+        <a href="contact.html#sample-form">Request a sample kit</a>
+        <a href="https://wa.me/918791765762">WhatsApp: +91 8791765762</a>
       </div>
     </div>
   </footer>
-
-  <script src="js/main.js"></script>
-    <!-- Print Button -->
-    <div style="text-align: center; margin: 32px 0;">
-      <button class="print-btn" aria-label="Print technical specification sheet" onclick="window.print();">
-        Print / Save Technical Spec Sheet (PDF)
-      </button>
-    </div>
+  <script defer src="js/showroom-pages.js"></script>
 </body>
 </html>
