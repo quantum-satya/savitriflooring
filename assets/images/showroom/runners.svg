@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200">
+  <defs>
+    <g id="runner" stroke="#845329" stroke-linejoin="round">
+      <path fill="#eec38b" d="M10 87L276 10l60 17-266 77z"/>
+      <path fill="#b7804e" d="M70 104l266-77v42L70 146z"/>
+      <path fill="#dcaa71" d="M10 87l60 17v42l-60-17z"/>
+      <path fill="none" opacity=".65" d="M23 86l90-25q41-12 59-14t100-31M51 94l109-33q32-11 67-14l86-23M80 112l206-60M80 132q68-23 118-35t125-39M12 117q35-7 46 24M12 110q40-5 56 27M15 97q37 2 50 21"/>
+    </g>
+  </defs>
+  <use href="#runner"/>
+  <use href="#runner" x="130" y="40"/>
+</svg>

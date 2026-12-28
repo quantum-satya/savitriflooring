@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200">
+  <defs>
+    <g id="board" stroke="#926939" stroke-linejoin="round">
+      <path fill="#f3dbb1" d="M10 99L290 23l57 18L67 117z"/>
+      <path fill="#c6a06b" d="M67 117l280-76v21L67 138z"/>
+      <path fill="#e2bb83" d="M67 124l280-76 6 2v7L73 133l-6-2z"/>
+      <path fill="#efd09d" d="M10 99l57 18v7l6 2v7l-6-2v7l-57-18v-7l6 2v-7l-6-2z"/>
+      <path fill="none" opacity=".45" d="M27 100l96-27q22-6 46-9t121-34M54 109l90-24q88-27 112-30l72-17M84 91q96-32 154-41zM95 115l213-58"/>
+    </g>
+  </defs>
+  <use href="#board"/>
+  <use href="#board" x="57" y="18"/>
+  <use href="#board" x="114" y="36"/>
+</svg>

@@ -1,0 +1,182 @@
+/* Homepage only. Keep the shared typography and reset. */
+.showroom-page {
+  --navy: #192e3d;
+  --arena: #20394b;
+  --ivory: #f8f6ef;
+  --timber: #e8dcc6;
+  --gold: #bd9867;
+  --secondary: #475569;
+  color: var(--navy);
+  background: white;
+  overflow-x: visible;
+}
+.showroom-wrap {
+  width: min(1200px, 92%);
+  margin-inline: auto;
+}
+.showroom-page img { display: block; width: 100%; height: auto; }
+.showroom-page :is(h1, h2) { color: inherit; line-height: 1.15; }
+.showroom-page h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); }
+.showroom-page :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+/* Corporate strip and navigation */
+.showroom-strip, .showroom-footer {
+  background: var(--navy);
+  color: white;
+}
+.showroom-strip {
+  padding-block: 6px;
+  font-size: .76rem;
+  letter-spacing: .09em;
+  font-weight: 600;
+}
+.showroom-header, .showroom-nav, .showroom-links, .showroom-footer .showroom-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px clamp(20px, 3vw, 40px);
+}
+.showroom-header { padding-block: 15px; }
+.showroom-brand {
+  border-left: 5px solid var(--gold);
+  padding-left: 10px;
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: .055em;
+  line-height: 1;
+}
+.showroom-brand span {
+  display: block;
+  font-size: .78rem;
+  letter-spacing: .36em;
+  margin-top: 4px;
+}
+.showroom-nav { font-size: .95rem; font-weight: 600; }
+.showroom-nav :is([aria-current], a:hover), .showroom-link, .showroom-links a, .showroom-footer a:hover {
+  text-decoration: underline 2px var(--gold);
+  text-underline-offset: 6px;
+}
+.showroom-toggle { display: none; }
+
+/* Court and copy */
+.showroom-hero, .showroom-resources { background: var(--arena); color: white; }
+.showroom-split {
+  display: grid;
+  grid-template-columns: 46fr 54fr;
+  gap: 3%;
+  align-items: center;
+  padding-block: 32px;
+}
+.showroom-hero p { color: var(--timber); font-size: 1.05rem; }
+.showroom-hero .showroom-eyebrow {
+  font-weight: 700;
+  font-size: .8rem;
+  letter-spacing: .14em;
+  color: #e1bc89;
+}
+.showroom-page h1 { margin: 12px 0 16px; font-size: clamp(2rem, 4.2vw, 3.25rem); }
+.showroom-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.showroom-button {
+  /* Switch foreground and background together, including on hover exit. */
+  transition: none;
+  padding: 11px 22px;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: .95rem;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+.showroom-outline { background: transparent; color: white; border-color: white; }
+.showroom-button:hover { background: var(--ivory); color: var(--navy); }
+.showroom-actions a:focus-visible { outline-color: white; }
+
+/* Application and product galleries */
+.showroom-gallery { background: var(--ivory); padding-block: 36px; }
+.showroom-gallery h2 { text-align: center; margin-bottom: 24px; }
+.showroom-sports-grid, .showroom-products {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 1.6vw, 22px);
+}
+.showroom-sport-card, .showroom-products a {
+  border: 1px solid var(--timber);
+  border-radius: 6px;
+  background: var(--timber);
+  padding: 16px;
+}
+.showroom-gallery a:hover { border-color: var(--gold); box-shadow: 0 4px 12px #192e3d18; }
+.showroom-sport-image { aspect-ratio: 2; }
+.showroom-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 12px;
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: var(--navy);
+}
+.showroom-title::after, .showroom-link::after { content: " →"; }
+.showroom-products { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.showroom-products a {
+  position: relative;
+  background: white;
+  color: var(--secondary);
+  font-size: .94rem;
+}
+.showroom-products img { aspect-ratio: 2.4; object-fit: cover; background: var(--ivory); }
+.showroom-products small {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 1px 6px;
+  background: white;
+}
+.showroom-products .showroom-title { margin-bottom: 6px; }
+
+.showroom-mill { gap: 6%; padding-block: 40px; }
+.showroom-mill img { aspect-ratio: 2.2; object-fit: cover; border-radius: 6px; }
+.showroom-mill figcaption { font-size: .85rem; margin-top: 6px; color: var(--secondary); }
+.showroom-mill p { color: var(--secondary); margin-block: 14px; }
+.showroom-link { font-weight: 600; }
+.showroom-link:hover, .showroom-links a:hover { text-decoration-color: currentColor; }
+
+.showroom-resources { text-align: center; padding-block: 32px; }
+.showroom-links { justify-content: center; margin: 18px 0; font-weight: 600; }
+.showroom-resources p, .showroom-footer { font-size: .9rem; color: var(--timber); }
+.showroom-footer { padding-block: 32px; }
+.showroom-footer strong, .showroom-footer a { display: block; color: white; }
+.showroom-footer p, .showroom-footer a { margin-block: 6px; }
+
+@media (width < 1024px) {
+  .showroom-sports-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 850px) {
+  .showroom-toggle:not([hidden]) {
+    display: block;
+    background: white;
+    color: var(--navy);
+    padding: 10px 16px;
+    border: 1px solid var(--navy);
+    border-radius: 4px;
+    font: inherit;
+    cursor: pointer;
+  }
+  .showroom-toggle:not([hidden])[aria-expanded="false"] + .showroom-nav { display: none; }
+  .showroom-nav { width: 100%; display: grid; gap: 0; }
+  .showroom-nav a { padding-block: 10px; }
+  .showroom-split { grid-template-columns: 1fr; gap: 24px; }
+  .showroom-hero img { max-width: 540px; justify-self: center; }
+  .showroom-products { grid-template-columns: 1fr; }
+}
+@media (max-width: 540px) {
+  .showroom-sport-card { padding: 10px; }
+  .showroom-sport-card .showroom-title { font-size: .97rem; }
+  .showroom-button { padding-inline: 12px; font-size: .89rem; }
+  .showroom-links { flex-direction: column; }
+}
+@media (max-width: 350px) {
+  .showroom-sports-grid { grid-template-columns: 1fr; }
+}

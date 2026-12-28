@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" fill="none">
+  <defs>
+    <linearGradient id="wood" x2="0" y2="1">
+      <stop stop-color="#bd9867" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#bd9867" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".09" stop-color="white"/>
+      <stop offset=".91" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="edges"><path fill="url(#fade)" d="M0 0h720v380H0z"/></mask>
+    <g id="bay" stroke="#e8dcc6">
+      <path d="M24 288V28h672v260M24 57h672M24 28l42 29 42-29 42 29 42-29 42 29 42-29 42 29 42-29 42 29 42-29 42 29 42-29 42 29 42-29 42 29 42-29"/>
+      <path d="M17 288V22h686v266M24 117h672" opacity=".5"/>
+      <path d="M90 66h85m370 0h85" stroke-width="5"/>
+    </g>
+    <!-- All board edges project from (360,95). -->
+    <g id="boards" stroke="#e8dcc6" stroke-width="1">
+      <path d="M370 170l28 210M380 170l56 210M390 170l84 210M400 170l112 210M410 170l140 210M420 170l168 210M430 170l196 210M440 170l224 210M450 170l252 210M460 170l280 210M470 170l308 210M480 170l336 210M490 170l364 210"/>
+      <path d="M360 299h27m-7-55h20m19 0h20m-39 156h38m34-96h28m-52-77h18m85 107h32m-23-89h20m-17-39h15m60 166h37m-20-86h26"/>
+    </g>
+  </defs>
+  <g mask="url(#edges)">
+    <g opacity=".44">
+      <use href="#bay"/>
+      <use href="#bay" transform="translate(126 33.25) scale(.65)"/>
+      <use href="#bay" transform="translate(180 47.5) scale(.5)"/>
+      <use href="#bay" transform="translate(219 57) scale(.4  .4)"/>
+      <path stroke="#e8dcc6" d="M0 23l230 46h260L720 23M0 54l230 26h260L720 54M0 119l230-15h260l230 15M0 180l230-54h260l230 54M0 230l230-49M165 8l138 61M555 8L417 69M360 8v61M230 69v101h260V69"/>
+    </g>
+    <path fill="url(#wood)" d="M230 170h260l364 210H-134z"/>
+    <g opacity=".47">
+      <use href="#boards"/>
+      <use href="#boards" transform="translate(720) scale(-1 1)"/>
+      <path d="M360 170v210" stroke="#e8dcc6"/>
+    </g>
+    <g stroke="#f8f6ef" stroke-width="2.2" stroke-linejoin="round">
+      <path d="M251 180h218l212 165H39zM197 222h326"/>
+      <ellipse cx="360" cy="222" rx="43" ry="12"/>
+      <path d="M325 180l-6 15h82l-6-15M226 345l39-73h190l39 73" fill="#bd9867" fill-opacity=".3"/>
+      <ellipse cx="360" cy="195" rx="31" ry="6"/>
+      <ellipse cx="360" cy="272" rx="69" ry="23"/>
+      <path d="M269 180l-5 5c-22 35 214 35 192 0l-5-5M86 345l37-35c62-101 412-101 474 0l37 35" stroke="#e1bb86"/>
+      <path d="M359 171v-43M333 117h54v24h-54z" fill="#20394b"/>
+      <path d="M350 130h20v9h-20M351 143l4 10h10l4-10"/>
+      <ellipse cx="360" cy="142" rx="11" ry="2" stroke="#e1bb86"/>
+    </g>
+  </g>
+</svg>
